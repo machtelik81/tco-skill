@@ -38,7 +38,7 @@ Cached-input prices: UNVERIFIED for GPT-5.6; the skill then prices re-read conte
 
 ## Fallback relative cost factors (use only if a price above is UNVERIFIED or stale)
 
-Blended cost per task, low tier = 1: mid ≈ 12, high ≈ 25 (Claude, derived from the table above at a 4:1 input:output mix). Heuristic.
+Blended cost per task, low tier = 1: mid ≈ 20, high ≈ 40 (Claude, derived from the table above at a 4:1 input:output mix). Heuristic.
 
 ## Overhead constants (heuristics, UNVERIFIED — tune from experience)
 

@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+- `prices.md`: corrected the fallback relative cost factors to mid ≈ 20 and high ≈ 40 (were 12 and 25), as derived from the Claude table at a 4:1 mix.
+- Scenarios 3, 4 and 6 and the README example: corrected amounts and savings; no expected decision changes.
+- New `tco/tests/check_numbers.py` (standard library only): recomputes the factors and the amounts of scenarios 1, 3, 4 and 6 from `prices.md`.
+
 ## v0.2.0 - 2026-10-11
 
 - Billing mode: ask API vs subscription once; on a subscription report tokens first, USD as notional.

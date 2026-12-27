@@ -56,7 +56,7 @@ Task: rename a term across 40 files (disjoint, verifiable by grep).
 | files 11-20     | haiku             | parallel  | yes      | file list    |
 | files 21-30     | haiku             | parallel  | yes      | file list    |
 | files 31-40     | haiku             | parallel  | yes      | file list    |
-TCO direct (mid) ≈ $0.28, decomposed ≈ $0.09 (about 68% lower).
+TCO direct (mid) ≈ $0.28, decomposed ≈ $0.074 (about 73% lower).
 Assumptions: 80k in / 12k out; context_dup 5k per worker; integration at mid tier.
 ```
 
@@ -71,7 +71,7 @@ Assumptions: 80k in / 12k out; context_dup 5k per worker; integration at mid tie
 
 ## Maintaining prices.md
 
-Before each release, re-verify every price against the provider pages linked in `tco/prices.md` and bump `last_updated`. Keep prices that cannot be verified marked UNVERIFIED. `confirm_threshold` is an editable default. There is no automated price fetching by design.
+Before each release, re-verify every price against the provider pages linked in `tco/prices.md` and bump `last_updated`. Then run `python3 tco/tests/check_numbers.py`; it recomputes the fallback factors and example amounts and names every figure that no longer matches. Keep prices that cannot be verified marked UNVERIFIED. `confirm_threshold` is an editable default. There is no automated price fetching by design.
 
 ## License
 
