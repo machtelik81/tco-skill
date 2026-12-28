@@ -97,12 +97,12 @@ Root agent reviews each return, integrates, resolves conflicts, runs verificatio
 ## Platform mapping
 Tiers: low / mid / high. Prices in `prices.md`.
 
-| Tier | Claude Code (Agent tool `model`) | Codex CLI 0.153.4 (model, reasoning) |
+| Tier | Claude Code (Agent tool `model`) | Codex CLI (model, reasoning) |
 |---|---|---|
-| low | `haiku` | `gpt-5.6-luna`, `low` |
-| mid | `sonnet` | `gpt-5.6-terra`, `medium` |
-| high | `opus` | `gpt-5.6-sol`, `high` |
+| low | `haiku` | `gpt-6-luna`, `low` |
+| mid | `sonnet` | `gpt-6.1-terra`, `medium` |
+| high | `opus` | `gpt-6.2-sol`, `high` |
 
 Claude Code: pass `model: "haiku" | "sonnet" | "opus"` in the Agent call. Which model version each alias resolves to: [uncertain]; check the Agent tool description or the `model` field in the session records.
 
-Codex: finding on 0.153.4 — the `multi_agent` feature is stable and enabled, and the binary's `spawn_agent` tool text describes optional `model` and `reasoning_effort` overrides (honoured only when `fork_turns` is `"none"` or a positive integer string; full-history forks inherit the parent). Derived from binary strings, not from a live run [uncertain]. Therefore: in Codex, spawn subagents with `spawn_agent` setting `model`, `reasoning_effort` and `fork_turns: "none"` per the table above. If the call rejects these parameters, output the plan only and tell the user to start each step manually. Never invent flags or slugs.
+Codex: `gpt-6.1-terra` requires CLI 0.159.0 or later. Subagent finding on 0.153.4 — the `multi_agent` feature is stable and enabled, and the binary's `spawn_agent` tool text describes optional `model` and `reasoning_effort` overrides (honoured only when `fork_turns` is `"none"` or a positive integer string; full-history forks inherit the parent). Derived from binary strings, not from a live run [uncertain]. Therefore: in Codex, spawn subagents with `spawn_agent` setting `model`, `reasoning_effort` and `fork_turns: "none"` per the table above. If the call rejects these parameters, output the plan only and tell the user to start each step manually. Never invent flags or slugs.

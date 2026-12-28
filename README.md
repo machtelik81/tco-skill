@@ -63,11 +63,10 @@ Assumptions: 80k in / 12k out; context_dup 5k per worker; integration at mid tie
 ## Limitations
 
 - The Codex `spawn_agent` model override (`model`, `reasoning_effort`, `fork_turns`) is derived from binary strings of Codex CLI 0.153.4 and was never run live [uncertain]. If the call rejects the parameters, the skill outputs the plan only.
-- Overhead constants and GPT-5.6 reasoning-effort multipliers are UNVERIFIED heuristics.
+- Overhead constants and GPT reasoning-effort multipliers are UNVERIFIED heuristics.
 - Which model version the Claude aliases `haiku`, `sonnet` and `opus` resolve to is [uncertain].
 - Prices are a snapshot and go stale; the skill warns when `last_updated` is older than 90 days.
 - The scenarios (9) were walked through against the rules, not exercised in live runs.
-- Cache-read and batch prices were added from a partial read of the provider pages; re-verify before large jobs.
 
 ## Maintaining prices.md
 

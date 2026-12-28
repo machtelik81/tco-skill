@@ -1,7 +1,9 @@
 # Changelog
 
-## Unreleased
+## v0.3.0 - 2026-12-28
 
+- `prices.md`: all prices re-verified on the provider pages (`last_updated: 2026-12-28`). Claude Sonnet 5.6 and Opus 5.6 replace 5.5 at unchanged prices; Fable 5.2 replaces 5.1.
+- Codex tiers now map to gpt-6-luna / gpt-6.1-terra / gpt-6.2-sol instead of the gpt-5.6 models, in `SKILL.md` and `prices.md`, with verified cache-read prices. gpt-6.1-terra requires Codex CLI 0.159.0 or later.
 - `prices.md`: corrected the fallback relative cost factors to mid ≈ 20 and high ≈ 40 (were 12 and 25), as derived from the Claude table at a 4:1 mix.
 - Scenarios 3, 4 and 6 and the README example: corrected amounts and savings; no expected decision changes.
 - New `tco/tests/check_numbers.py` (standard library only): recomputes the factors and the amounts of scenarios 1, 3, 4 and 6 from `prices.md`.
