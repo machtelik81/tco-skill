@@ -5,6 +5,7 @@
 - `prices.md`: corrected the fallback relative cost factors to mid ≈ 20 and high ≈ 40 (were 12 and 25), as derived from the Claude table at a 4:1 mix.
 - Scenarios 3, 4 and 6 and the README example: corrected amounts and savings; no expected decision changes.
 - New `tco/tests/check_numbers.py` (standard library only): recomputes the factors and the amounts of scenarios 1, 3, 4 and 6 from `prices.md`.
+- The number checker requires at least two decimal places for parsed USD amounts, matches README token counts against scenario 3, recomputes the amount in the README's first example, and checks that Haiku rates over 100k tokens use a consistent multiplier of at least one.
 
 ## v0.2.0 - 2026-10-11
 
